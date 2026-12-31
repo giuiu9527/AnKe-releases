@@ -8,6 +8,18 @@
 
 ## 更新说明
 
+### v1.0.8
+- 内置 AI 验证码识别（OpenRouter 视觉模型 `deepseek/deepseek-v4.1-flash-1214`）：
+  - 点选图形（「真人交互验证」：按上方图形顺序，在下方依次点选）→ 截图 → 视觉模型返回坐标 → CDP 逐点点选
+  - 滑块 → numpy 边缘列投影找缺口 → 人类化轨迹拖动
+  - 配置：`data/captcha_ai.json`（`key` / `base` / `model`），也可用环境变量 `CAPTCHA_AI_KEY` / `CAPTCHA_AI_BASE` / `CAPTCHA_AI_MODEL` 覆盖
+  - 提示词带截图真实像素尺寸，模型返回坐标按图尺寸裁剪
+  - 弹窗文本自动提炼成题目 hint（只取含「验证/图形/点选/依次」等字样的行）
+- 看门狗 `_resume_worker`：自动恢复播放前先查验证码，有就处理完直接返回
+- 修复（v1.0.7 起）：冻结版 exe 子进程派发——点「开始抓包」不再弹第二个窗口；`mitmdump` 端口/addon 生效；「合成 MP4」走 `build_mp4`
+- 提示：CDP 链路依赖 First（`First-main/main.py`，端口 62000）；用前先起 First 并重新打开一次小程序
+- SHA256: `bc889ef4618e6a89b4037227058599fba7e571d13d9886c0fb81fec60620e05b`
+
 ### v1.0.7
 - 新增 `captcha_solver.py`：播放时弹「滑动 / 点选」验证码的自动处理
   - 链路：CDP 探测弹窗 → 截图 → 识别 → 人类化轨迹拖动 / 点选 → 复核是否通过
