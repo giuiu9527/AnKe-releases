@@ -3,4 +3,4 @@ package_url: https://github.com/giuiu9527/AnKe-releases/releases/download/v1.0.7
 sha256: 38591f667e50cdbdb90e44d590fb900a92746f0b8bfb385b3c04377931676bc4
 size: 117501664
 date: 2026-12-31
-notes: 安课课程视频抓取工具 v1.0.7：新增验证码自动处理（CDP 探测弹窗 + 滑块缺口识别 / 视觉模型点选 + 人类化轨迹拖动），看门狗在自动恢复播放前先处理验证码；含在线更新器 AnKeUpdater.exe（校验 SHA256、保留 data、更新后重启）。
+notes: 安课课程视频抓取工具 v1.0.7：修复冻结版点击「开始抓包」弹出第二个窗口的问题（exe 子进程正确派发 mitmdump / build_mp4，端口与 addon 生效）；含验证码自动处理（滑动缺口识别 / 视觉模型点选 + 人类化轨迹拖动）与在线更新器 AnKeUpdater.exe（校验 SHA256、保留 data、更新后重启）。
