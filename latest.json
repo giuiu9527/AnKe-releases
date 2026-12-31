@@ -1,8 +1,8 @@
 {
-    "version":  "v1.0.5",
-    "package":  "https://github.com/giuiu9527/AnKe-releases/releases/download/v1.0.5/AnKe-v1.0.5-win64.zip",
-    "sha256":  "fc9fd3f6c7ff21f223ea266f957d47f62d0b6ab4405e390e4e008d4b963b7c74",
-    "size":  117438287,
-    "date":  "2026-12-31",
-    "notes":  "安课课程视频抓取工具 v1.0.5：内置 mitmproxy/ffmpeg 运行时，含在线更新器 AnKeUpdater.exe（支持下载校验 SHA256、保留 data 数据、更新后重启）"
+    "version": "v1.0.6",
+    "package": "https://github.com/giuiu9527/AnKe-releases/releases/download/v1.0.6/AnKe-v1.0.6-win64.zip",
+    "sha256": "2bbd10fb6a4556924227976e00833197803e594e74a69bf755de9d5d3431c4f0",
+    "size": 117484179,
+    "date": "2026-12-31",
+    "notes": "安课课程视频抓取工具 v1.0.6：新增验证码自动处理（CDP 探测弹窗 + 滑块缺口识别 / 视觉模型点选 + 人类化轨迹拖动），看门狗在自动恢复播放前先处理验证码；含在线更新器 AnKeUpdater.exe（校验 SHA256、保留 data、更新后重启）。"
 }

@@ -1,6 +1,6 @@
-version: v1.0.5
-package_url: https://github.com/giuiu9527/AnKe-releases/releases/download/v1.0.5/AnKe-v1.0.5-win64.zip
-sha256: 1aec870869bd02ec1d4a286284c872150a23b874bac77a6711adab91f00b99a7
-size: 117417758
+version: v1.0.6
+package_url: https://github.com/giuiu9527/AnKe-releases/releases/download/v1.0.6/AnKe-v1.0.6-win64.zip
+sha256: 2bbd10fb6a4556924227976e00833197803e594e74a69bf755de9d5d3431c4f0
+size: 117484179
 date: 2026-12-31
-notes: 首个线上版本：安课课程视频抓取工具 v1.0.5（含在线更新器 AnKeUpdater.exe）
+notes: 安课课程视频抓取工具 v1.0.6：新增验证码自动处理（CDP 探测弹窗 + 滑块缺口识别 / 视觉模型点选 + 人类化轨迹拖动），看门狗在自动恢复播放前先处理验证码；含在线更新器 AnKeUpdater.exe（校验 SHA256、保留 data、更新后重启）。
