@@ -16,7 +16,7 @@
   - 看门狗 `_resume_worker` 在自动恢复播放前先查验证码，有就处理完直接返回
   - 可单独调：`python captcha_solver.py --probe`（只看不点）/ `CAPTCHA_DRY=1`（只算不点）
 - 版本号 v1.0.5 → v1.0.6，发布包同步更新
-- SHA256: `2bbd10fb6a4556924227976e00833197803e594e74a69bf755de9d5d3431c4f0`
+- SHA256: `f34bbf3be56edbe97da56359eb38678b049cb7a9cbcd62e0bd91a37cd3adef4b`
 
 ### v1.0.5
 - 安课课程视频抓取工具 v1.0.5（AnKe 抓取 GUI + 合成 MP4 + 自动恢复播放 + 托盘）。
