@@ -8,6 +8,16 @@
 
 ## 更新说明
 
+### v1.0.7
+- 新增 `captcha_solver.py`：播放时弹「滑动 / 点选」验证码的自动处理
+  - 链路：CDP 探测弹窗 → 截图 → 识别 → 人类化轨迹拖动 / 点选 → 复核是否通过
+  - 滑块：缺口边缘列投影自动定位（只用 numpy + Pillow，不依赖 cv2）
+  - 点选：接 OpenAI 兼容视觉模型（`CAPTCHA_AI_KEY` / `CAPTCHA_AI_BASE` / `CAPTCHA_AI_MODEL`）；没配 key 时退回 ddddocr
+  - 看门狗 `_resume_worker` 在自动恢复播放前先查验证码，有就处理完直接返回
+  - 可单独调：`python captcha_solver.py --probe`（只看不点）/ `CAPTCHA_DRY=1`（只算不点）
+- 版本号 v1.0.5 → v1.0.6，发布包同步更新
+- SHA256: `38591f667e50cdbdb90e44d590fb900a92746f0b8bfb385b3c04377931676bc4`
+
 ### v1.0.6
 - 新增 `captcha_solver.py`：播放时弹「滑动 / 点选」验证码的自动处理
   - 链路：CDP 探测弹窗 → 截图 → 识别 → 人类化轨迹拖动 / 点选 → 复核是否通过
