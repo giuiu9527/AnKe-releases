@@ -1,12 +1,12 @@
 {
   "product": "anke-pro",
-  "version": "v2.1.1",
-  "tag": "pro-v2.1.1",
-  "package": "https://github.com/giuiu9527/AnKe-releases/releases/download/pro-v2.1.1/AnKe-Pro-v2.1.1.zip",
-  "sha256": "38c0138cd85cdbe787f141e32063925da79c9a3ce67cddd1d31c7e159605f2e9",
-  "size": 82485,
+  "version": "v2.1.2",
+  "tag": "pro-v2.1.2",
+  "package": "https://github.com/giuiu9527/AnKe-releases/releases/download/pro-v2.1.2/AnKe-Pro-v2.1.2.zip",
+  "sha256": "fb9f7f48840cbf49b33b040829a9977531fe70b50913d6f8aeab8017cdbfb9e3",
+  "size": 83128,
   "date": "2027-01-01",
   "min_python": "3.10",
-  "notes": "修复验证码弹窗处于「连接已更新，请重新连接后继续」（无图板）时看门狗空转卡课的问题：自动识别并点击「重新连接」出新图后再过滑块/点选，连续重连设上限防狂点 / 抓包进程改由主程序独立托管：启动前自动清理残留的安课 run_mitmdump 孤儿进程，不再静默沿用外部进程，保证停止/退出/升级时干净释放端口与代理 / 支持 --autostart 参数启动即自动进入抓包托管；在线升级重启时若原本在抓包会自动恢复抓包托管；静默检查更新不再弹确认框 / 在线更新备份改为存放在各自目录 _update_backup（按毫秒+序号防冲突，最多保留最近 5 份），避免不同安装目录在临时目录串备份 / 发布脚本改为先推送 pro_latest.json 再创建 Release，使 pro-v* 标签精确指向包含本次清单的提交",
+  "notes": "包含 v2.1.1 全部改进：验证码「重新连接」死循环自动恢复、抓包 mitmdump 独立托管、--autostart 自动抓包与升级重启自动恢复、更新备份按目录隔离限留 5 份 / 修复 PowerShell 查询进程命令行时管道默认 GBK 编码导致中文安装路径变成乱码、从而主进程按目录检测与残留 mitmdump 识别失效的问题：改用 WQL 服务端过滤 + 强制 UTF8 输出编码 / 发布脚本自动为本地克隆仓库补设 git 作者信息（仅仓库本地配置，沿用上次提交作者），避免新克隆发布库首次提交失败",
   "exe": null
 }

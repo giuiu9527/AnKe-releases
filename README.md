@@ -4,6 +4,8 @@
 
 - **安课助手 Pro（在线更新版）**：使用独立清单 `pro_latest.json` 与 `pro-*` 标签的 Release 更新；程序内点右上角「检查更新」或运行 `pro_updater.py --gui` 即可自动升级，不影响旧版 `安课.exe` 更新。
 
+- **安课助手 Pro（在线更新版）**：使用独立清单 `pro_latest.json` 与 `pro-*` 标签的 Release 更新；程序内点右上角「检查更新」或运行 `pro_updater.py --gui` 即可自动升级，不影响旧版 `安课.exe` 更新。
+
 **安课**课程视频抓取工具（微信小程序被动抓包 + 合成 MP4）的公开更新源，只存放发布包与更新清单，不含源码。
 
 - 下载：[Releases](../../releases) 最新版本，解压后运行 `安课.exe`（同目录 `AnKeUpdater.exe` 为在线更新程序）。
@@ -26,6 +28,13 @@
 - 发布脚本改为先推送 pro_latest.json 再创建 Release，使 pro-v* 标签精确指向包含本次清单的提交
 - 更新清单：`pro_latest.json`（与旧版 `latest.json` 隔离）
 - SHA256: `cfd9ec246ff020c1dde852f4d9636921a38db4a181e77a9a533c800e6d529e50`
+
+### Pro v2.1.2（安课助手 Pro 独立更新线）
+- 包含 v2.1.1 全部改进：验证码「重新连接」死循环自动恢复、抓包 mitmdump 独立托管、--autostart 自动抓包与升级重启自动恢复、更新备份按目录隔离限留 5 份
+- 修复 PowerShell 查询进程命令行时管道默认 GBK 编码导致中文安装路径变成乱码、从而主进程按目录检测与残留 mitmdump 识别失效的问题：改用 WQL 服务端过滤 + 强制 UTF8 输出编码
+- 发布脚本自动为本地克隆仓库补设 git 作者信息（仅仓库本地配置，沿用上次提交作者），避免新克隆发布库首次提交失败
+- 更新清单：`pro_latest.json`（与旧版 `latest.json` 隔离）
+- SHA256: `fb9f7f48840cbf49b33b040829a9977531fe70b50913d6f8aeab8017cdbfb9e3`
 
 ## 更新说明
 
