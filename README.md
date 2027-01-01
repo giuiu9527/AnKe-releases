@@ -1,10 +1,20 @@
 # 安课 Releases
 
+- **安课助手 Pro（在线更新版）**：使用独立清单 `pro_latest.json` 与 `pro-*` 标签的 Release 更新；程序内点右上角「检查更新」或运行 `pro_updater.py --gui` 即可自动升级，不影响旧版 `安课.exe` 更新。
+
 **安课**课程视频抓取工具（微信小程序被动抓包 + 合成 MP4）的公开更新源，只存放发布包与更新清单，不含源码。
 
 - 下载：[Releases](../../releases) 最新版本，解压后运行 `安课.exe`（同目录 `AnKeUpdater.exe` 为在线更新程序）。
 - 在线更新：双击 `AnKeUpdater.exe` 打开界面，或命令行 `AnKeUpdater.exe --check` / `AnKeUpdater.exe`。程序读取本库 `latest.json`，下载后校验 SHA256 再覆盖安装目录，并保留 `data/` 抓包数据。
 - 更新清单：`latest.json`（版本 / 下载地址 / SHA256 / 大小 / 更新说明）。
+
+### Pro v2.1.0（安课助手 Pro 独立更新线）
+- 新增在线更新：界面右上角「检查更新」一键检测、下载、SHA256 与语法校验、自动备份回滚、保留 config.json / captcha_ai.json，安装后可一键安全重启生效
+- 新增独立更新器 pro_updater.py 与「在线更新.bat」，不开主程序也能更新；更新通道使用 pro_latest.json 与 pro-v* 标签，不影响旧版安课 v1.x 更新源
+- 修复看门狗验证码分支把 self._log 误写为 self.on_log(..., sig=...) 导致自动过验证码报 unexpected keyword argument 'sig' 的问题
+- 启动脚本自动检测并安装缺失 Python 依赖（mitmproxy / websockets / pillow / numpy / imageio-ffmpeg），支持新电脑解压即用与一键创建桌面快捷方式
+- 更新清单：`pro_latest.json`（与旧版 `latest.json` 隔离）
+- SHA256: `4c5ccccd492d7fc47ee72714a87ed175d3e35ce6037038bab251d2820a52e358`
 
 ## 更新说明
 
