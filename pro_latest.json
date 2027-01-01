@@ -1,12 +1,12 @@
 {
   "product": "anke-pro",
-  "version": "v2.1.0",
-  "tag": "pro-v2.1.0",
-  "package": "https://github.com/giuiu9527/AnKe-releases/releases/download/pro-v2.1.0/AnKe-Pro-v2.1.0.zip",
-  "sha256": "4c5ccccd492d7fc47ee72714a87ed175d3e35ce6037038bab251d2820a52e358",
-  "size": 78754,
+  "version": "v2.1.1",
+  "tag": "pro-v2.1.1",
+  "package": "https://github.com/giuiu9527/AnKe-releases/releases/download/pro-v2.1.1/AnKe-Pro-v2.1.1.zip",
+  "sha256": "38c0138cd85cdbe787f141e32063925da79c9a3ce67cddd1d31c7e159605f2e9",
+  "size": 82485,
   "date": "2027-01-01",
   "min_python": "3.10",
-  "notes": "新增在线更新：界面右上角「检查更新」一键检测、下载、SHA256 与语法校验、自动备份回滚、保留 config.json / captcha_ai.json，安装后可一键安全重启生效 / 新增独立更新器 pro_updater.py 与「在线更新.bat」，不开主程序也能更新；更新通道使用 pro_latest.json 与 pro-v* 标签，不影响旧版安课 v1.x 更新源 / 修复看门狗验证码分支把 self._log 误写为 self.on_log(..., sig=...) 导致自动过验证码报 unexpected keyword argument 'sig' 的问题 / 启动脚本自动检测并安装缺失 Python 依赖（mitmproxy / websockets / pillow / numpy / imageio-ffmpeg），支持新电脑解压即用与一键创建桌面快捷方式",
+  "notes": "修复验证码弹窗处于「连接已更新，请重新连接后继续」（无图板）时看门狗空转卡课的问题：自动识别并点击「重新连接」出新图后再过滑块/点选，连续重连设上限防狂点 / 抓包进程改由主程序独立托管：启动前自动清理残留的安课 run_mitmdump 孤儿进程，不再静默沿用外部进程，保证停止/退出/升级时干净释放端口与代理 / 支持 --autostart 参数启动即自动进入抓包托管；在线升级重启时若原本在抓包会自动恢复抓包托管；静默检查更新不再弹确认框 / 在线更新备份改为存放在各自目录 _update_backup（按毫秒+序号防冲突，最多保留最近 5 份），避免不同安装目录在临时目录串备份 / 发布脚本改为先推送 pro_latest.json 再创建 Release，使 pro-v* 标签精确指向包含本次清单的提交",
   "exe": null
 }
