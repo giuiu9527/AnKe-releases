@@ -8,6 +8,8 @@
 
 - **安课助手 Pro（在线更新版）**：使用独立清单 `pro_latest.json` 与 `pro-*` 标签的 Release 更新；程序内点右上角「检查更新」或运行 `pro_updater.py --gui` 即可自动升级，不影响旧版 `安课.exe` 更新。
 
+- **安课助手 Pro（在线更新版）**：使用独立清单 `pro_latest.json` 与 `pro-*` 标签的 Release 更新；程序内点右上角「检查更新」或运行 `pro_updater.py --gui` 即可自动升级，不影响旧版 `安课.exe` 更新。
+
 **安课**课程视频抓取工具（微信小程序被动抓包 + 合成 MP4）的公开更新源，只存放发布包与更新清单，不含源码。
 
 - 下载：[Releases](../../releases) 最新版本，解压后运行 `安课.exe`（同目录 `AnKeUpdater.exe` 为在线更新程序）。
@@ -44,6 +46,12 @@
 - 补全发布包：lesson_queue.py / get_video_list.py 一并打包；pro_updater 打包环境下按 exe 所在目录定位
 - 更新清单：`pro_latest.json`（与旧版 `latest.json` 隔离）
 - SHA256: `59e285a3407d2aa8a12fce920e24f7594e1a8f3106fd833a03ba9cfe16580d6d`
+
+### Pro v2.3.0（安课助手 Pro 独立更新线）
+- 支持 QQ 小程序：配合 First 新增的 QQNT WMPF 20143 偏移配置（addresses.20143.json）与多目标注入，Pro 的抓包 / 看门狗 / 录制队列 / 自动合成在 QQ 小程序上同样可用
+- 版本号 v2.3.0（v2.2.0 + QQ 小程序支持），本地 version.json / dist / pro_latest.json / Release 资产 / README 全部同步
+- 更新清单：`pro_latest.json`（与旧版 `latest.json` 隔离）
+- SHA256: `ade1237acb4612664cd5453197fe1949823d8b3bb6ba3f123ac5e08cd32284cc`
 
 ## 更新说明
 

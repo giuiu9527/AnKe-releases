@@ -1,12 +1,12 @@
 {
   "product": "anke-pro",
-  "version": "v2.2.0",
-  "tag": "pro-v2.2.0",
-  "package": "https://github.com/giuiu9527/AnKe-releases/releases/download/pro-v2.2.0/AnKe-Pro-v2.2.0.zip",
-  "sha256": "59e285a3407d2aa8a12fce920e24f7594e1a8f3106fd833a03ba9cfe16580d6d",
-  "size": 97055,
+  "version": "v2.3.0",
+  "tag": "pro-v2.3.0",
+  "package": "https://github.com/giuiu9527/AnKe-releases/releases/download/pro-v2.3.0/AnKe-Pro-v2.3.0.zip",
+  "sha256": "ade1237acb4612664cd5453197fe1949823d8b3bb6ba3f123ac5e08cd32284cc",
+  "size": 97280,
   "date": "2027-01-02",
   "min_python": "3.10",
-  "notes": "新增「录制队列」：界面打开录制队列窗口，一键读取当前课程目录，勾选课时后按勾选顺序自动切课录制 / 看门狗支持按队列切课：currentLessonId 定位当前课时、播完自动判定、切课冷却与失败重试、队列进度回传界面 / 补全发布包：lesson_queue.py / get_video_list.py 一并打包；pro_updater 打包环境下按 exe 所在目录定位",
+  "notes": "支持 QQ 小程序：配合 First 新增的 QQNT WMPF 20143 偏移配置（addresses.20143.json）与多目标注入，Pro 的抓包 / 看门狗 / 录制队列 / 自动合成在 QQ 小程序上同样可用 / 版本号 v2.3.0（v2.2.0 + QQ 小程序支持），本地 version.json / dist / pro_latest.json / Release 资产 / README 全部同步",
   "exe": null
 }
