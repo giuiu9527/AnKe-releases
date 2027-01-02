@@ -6,6 +6,8 @@
 
 - **安课助手 Pro（在线更新版）**：使用独立清单 `pro_latest.json` 与 `pro-*` 标签的 Release 更新；程序内点右上角「检查更新」或运行 `pro_updater.py --gui` 即可自动升级，不影响旧版 `安课.exe` 更新。
 
+- **安课助手 Pro（在线更新版）**：使用独立清单 `pro_latest.json` 与 `pro-*` 标签的 Release 更新；程序内点右上角「检查更新」或运行 `pro_updater.py --gui` 即可自动升级，不影响旧版 `安课.exe` 更新。
+
 **安课**课程视频抓取工具（微信小程序被动抓包 + 合成 MP4）的公开更新源，只存放发布包与更新清单，不含源码。
 
 - 下载：[Releases](../../releases) 最新版本，解压后运行 `安课.exe`（同目录 `AnKeUpdater.exe` 为在线更新程序）。
@@ -35,6 +37,13 @@
 - 发布脚本自动为本地克隆仓库补设 git 作者信息（仅仓库本地配置，沿用上次提交作者），避免新克隆发布库首次提交失败
 - 更新清单：`pro_latest.json`（与旧版 `latest.json` 隔离）
 - SHA256: `fb9f7f48840cbf49b33b040829a9977531fe70b50913d6f8aeab8017cdbfb9e3`
+
+### Pro v2.2.0（安课助手 Pro 独立更新线）
+- 新增「录制队列」：界面打开录制队列窗口，一键读取当前课程目录，勾选课时后按勾选顺序自动切课录制
+- 看门狗支持按队列切课：currentLessonId 定位当前课时、播完自动判定、切课冷却与失败重试、队列进度回传界面
+- 补全发布包：lesson_queue.py / get_video_list.py 一并打包；pro_updater 打包环境下按 exe 所在目录定位
+- 更新清单：`pro_latest.json`（与旧版 `latest.json` 隔离）
+- SHA256: `59e285a3407d2aa8a12fce920e24f7594e1a8f3106fd833a03ba9cfe16580d6d`
 
 ## 更新说明
 

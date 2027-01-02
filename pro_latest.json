@@ -1,12 +1,12 @@
 {
   "product": "anke-pro",
-  "version": "v2.1.2",
-  "tag": "pro-v2.1.2",
-  "package": "https://github.com/giuiu9527/AnKe-releases/releases/download/pro-v2.1.2/AnKe-Pro-v2.1.2.zip",
-  "sha256": "fb9f7f48840cbf49b33b040829a9977531fe70b50913d6f8aeab8017cdbfb9e3",
-  "size": 83128,
-  "date": "2027-01-01",
+  "version": "v2.2.0",
+  "tag": "pro-v2.2.0",
+  "package": "https://github.com/giuiu9527/AnKe-releases/releases/download/pro-v2.2.0/AnKe-Pro-v2.2.0.zip",
+  "sha256": "59e285a3407d2aa8a12fce920e24f7594e1a8f3106fd833a03ba9cfe16580d6d",
+  "size": 97055,
+  "date": "2027-01-02",
   "min_python": "3.10",
-  "notes": "包含 v2.1.1 全部改进：验证码「重新连接」死循环自动恢复、抓包 mitmdump 独立托管、--autostart 自动抓包与升级重启自动恢复、更新备份按目录隔离限留 5 份 / 修复 PowerShell 查询进程命令行时管道默认 GBK 编码导致中文安装路径变成乱码、从而主进程按目录检测与残留 mitmdump 识别失效的问题：改用 WQL 服务端过滤 + 强制 UTF8 输出编码 / 发布脚本自动为本地克隆仓库补设 git 作者信息（仅仓库本地配置，沿用上次提交作者），避免新克隆发布库首次提交失败",
+  "notes": "新增「录制队列」：界面打开录制队列窗口，一键读取当前课程目录，勾选课时后按勾选顺序自动切课录制 / 看门狗支持按队列切课：currentLessonId 定位当前课时、播完自动判定、切课冷却与失败重试、队列进度回传界面 / 补全发布包：lesson_queue.py / get_video_list.py 一并打包；pro_updater 打包环境下按 exe 所在目录定位",
   "exe": null
 }
